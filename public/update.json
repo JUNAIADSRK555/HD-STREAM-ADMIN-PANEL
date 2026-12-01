@@ -1,20 +1,24 @@
 {
-  "latest_version_code": 102,
-  "latest_version_name": "3.4.55",
+  "latest_version_code": 103,
+  "latest_version_name": "3.4.56",
   "force_update": false,
-  "title": "HD STREAM v3.4.55 Update Available!",
-  "message": "• Direct In-App APK download & one-tap installer\n• Clean Multiple Streams selector UI\n• Instant app update check with mirror links\n• Fast HLS live playback fixes",
+  "title": "HD STREAM v3.4.56 Update Available!",
+  "message": "• Instant Telegram & APK Update popup on launch\n• Direct In-App APK download & one-tap installer\n• Clean Multiple Streams selector UI\n• Fast HLS live playback fixes",
+  "show_telegram_popup": true,
+  "telegram_title": "Join HD STREAM Official",
+  "telegram_message": "Latest APK updates, live cricket links & instant match alerts ke liye hamara Telegram channel join karein!",
+  "telegram_url": "https://t.me/livetvofficialapp",
   "update_links": [
     {
       "label": "Direct Update Now (In-App APK)",
+      "url": "https://cdn.jsdelivr.net/gh/JUNAIADSRK555/HD-STREAM-ADMIN-PANEL@main/public/HD-STREAM.apk"
+    },
+    {
+      "label": "Mirror APK (GitHub Raw)",
       "url": "https://raw.githubusercontent.com/JUNAIADSRK555/HD-STREAM-ADMIN-PANEL/main/public/HD-STREAM.apk"
     },
     {
-      "label": "Mirror APK Download",
-      "url": "https://github.com/JUNAIADSRK555/HD-STREAM-ADMIN-PANEL/raw/main/public/HD-STREAM.apk"
-    },
-    {
-      "label": "Telegram Channel",
+      "label": "Join Telegram Channel",
       "url": "https://t.me/livetvofficialapp"
     }
   ]
