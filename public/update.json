@@ -1,20 +1,20 @@
 {
-  "latest_version_code": 101,
-  "latest_version_name": "3.4.54",
+  "latest_version_code": 102,
+  "latest_version_name": "3.4.55",
   "force_update": false,
-  "title": "HD STREAM v3.4.54 Update Available!",
-  "message": "• Clean Multiple Streams selector UI\n• Instant app update check with mirror download links\n• Fast direct HLS playback & TV crash fixes\n\nTap any download link below to install the latest APK.",
+  "title": "HD STREAM v3.4.55 Update Available!",
+  "message": "• Direct In-App APK download & one-tap installer\n• Clean Multiple Streams selector UI\n• Instant app update check with mirror links\n• Fast HLS live playback fixes",
   "update_links": [
     {
-      "label": "Download Direct APK (Primary)",
+      "label": "Direct Update Now (In-App APK)",
       "url": "https://raw.githubusercontent.com/JUNAIADSRK555/HD-STREAM-ADMIN-PANEL/main/public/HD-STREAM.apk"
     },
     {
-      "label": "Download Mirror (GitHub Raw)",
+      "label": "Mirror APK Download",
       "url": "https://github.com/JUNAIADSRK555/HD-STREAM-ADMIN-PANEL/raw/main/public/HD-STREAM.apk"
     },
     {
-      "label": "Join Telegram Channel",
+      "label": "Telegram Channel",
       "url": "https://t.me/livetvofficialapp"
     }
   ]
