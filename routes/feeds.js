@@ -256,7 +256,7 @@ router.get(['/mobile', '/app-data'], async (req, res) => {
         notificationId: settings.notificationId || '',
         notificationTime: settings.notificationTime || settings.updatedAt || new Date().toISOString(),
         notificationActionUrl: settings.notificationActionUrl || '',
-        appVersion: '3.4.49',
+        appVersion: '3.4.50',
         minVersion: settings.minVersion || '1.0.0',
         apkDownloadUrl: settings.apkDownloadUrl || 'https://hd-stream-backend.onrender.com/HD-STREAM.apk',
         maintenanceMode: settings.maintenanceMode,
