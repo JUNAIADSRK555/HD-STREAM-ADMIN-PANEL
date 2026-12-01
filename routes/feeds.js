@@ -128,7 +128,7 @@ router.get(['/mobile', '/app-data'], async (req, res) => {
     // Track device activity in background
     const clientIp = req.headers['x-forwarded-for'] || req.socket?.remoteAddress || '';
     const userAgent = req.headers['user-agent'] || '';
-    Store.trackDevice(clientIp, userAgent).catch(() => {});
+    Store.trackDevice(clientIp, userAgent).catch(() => { });
 
     const isForceRefresh = req.query.refresh === 'true';
 
@@ -256,7 +256,7 @@ router.get(['/mobile', '/app-data'], async (req, res) => {
         notificationId: settings.notificationId || '',
         notificationTime: settings.notificationTime || settings.updatedAt || new Date().toISOString(),
         notificationActionUrl: settings.notificationActionUrl || '',
-        appVersion: '3.4.51',
+        appVersion: '3.4.52',
         minVersion: settings.minVersion || '1.0.0',
         apkDownloadUrl: settings.apkDownloadUrl || 'https://hd-stream-backend.onrender.com/HD-STREAM.apk',
         maintenanceMode: settings.maintenanceMode,
